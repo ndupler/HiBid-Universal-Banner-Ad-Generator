@@ -327,6 +327,27 @@
       }
     },
     {
+      "name": "BrockAuctionCompany,Inc.",
+      "brandOverrideHex": "#0655f4",
+      "logoUrl": "logos/BrockAuctionCompany,Inc.",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#da351f",
+        "btnBg": "#da351f",
+        "bannerBorder": "#da351f",
+        "auctionText": "#ffffff",
+        "dateText": "#ffffff"
+      }
+    },
+    {
       "name": "Bryan'sAuctionServices",
       "brandOverrideHex": "#c2c2c2",
       "logoUrl": "logos/Bryan'sAuctionServices",
