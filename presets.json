@@ -327,6 +327,2037 @@
       }
     },
     {
+      "name": "Brock Auction Company, Inc.",
+      "logoUrl": "logos/Brock Auction Company, Inc.",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#da351f",
+        "btnBg": "#c82f02",
+        "bannerBorder": "#d13214",
+        "auctionText": "#ffffff",
+        "dateText": "#ffffff"
+      }
+    },
+    {
+      "name": "Bryan'sAuctionServices",
+      "brandOverrideHex": "#c2c2c2",
+      "logoUrl": "logos/Bryan'sAuctionServices",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#101c36",
+        "btnBg": "#f0c100",
+        "bannerBorder": "#18455c"
+      }
+    },
+    {
+      "name": "C&AAuctions",
+      "brandOverrideHex": "#E3A439",
+      "logoUrl": "logos/C&AAuctions",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#7C0010",
+        "btnBg": "#7C0010",
+        "bannerBorder": "#7C0010"
+      }
+    },
+    {
+      "name": "ChrisThompsonAuctions",
+      "brandOverrideHex": "#bdbdbd",
+      "logoUrl": "logos/ChrisThompsonAuctions",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#030303",
+        "btnBg": "#000000",
+        "bannerBorder": "#030303"
+      }
+    },
+    {
+      "name": "ChuckCyderman&AssociatesLLC",
+      "brandOverrideHex": "#bdbdbd",
+      "logoUrl": "logos/ChuckCyderman&AssociatesLLC",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#2d7237",
+        "btnBg": "#e9ab00",
+        "bannerBorder": "#276d2d"
+      }
+    },
+    {
+      "name": "ClearViewRealty&Auction",
+      "brandOverrideHex": "#8b8989",
+      "logoUrl": "logos/ClearViewRealty&Auction",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#0D3865",
+        "btnBg": "#0B3664",
+        "bannerBorder": "#0D3865"
+      }
+    },
+    {
+      "name": "CLEAuctionCompany",
+      "brandOverrideHex": "#072044",
+      "logoUrl": "logos/CLEAuctionCompany",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#ac1c1e",
+        "btnBg": "#9e1613",
+        "bannerBorder": "#a51919",
+        "auctionText": "#ffffff",
+        "dateText": "#ffffff"
+      }
+    },
+    {
+      "name": "Coinhunters",
+      "brandOverrideHex": "#000000",
+      "logoUrl": "logos/Coinhunters",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#fad107",
+        "btnBg": "#000000",
+        "bannerBorder": "#fad107"
+      }
+    },
+    {
+      "name": "ColeRingerLLC",
+      "brandOverrideHex": "#a7a5a5",
+      "logoUrl": "logos/ColeRingerLLC",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#ffffff",
+        "btnBg": "#4424ee",
+        "bannerBorder": "#4828f2"
+      }
+    },
+    {
+      "name": "Collins&CompanyRealtorsAndAuctioneers",
+      "brandOverrideHex": "#121212",
+      "logoUrl": "logos/Collins&CompanyRealtorsAndAuctioneers",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#F1EE42",
+        "btnBg": "#F0ED29",
+        "bannerBorder": "#F0ED29"
+      }
+    },
+    {
+      "name": "CompassAuctions&RealEstate",
+      "brandOverrideHex": "#8b8989",
+      "logoUrl": "logos/CompassAuctions&RealEstate",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#5A337D",
+        "btnBg": "#5A337D",
+        "bannerBorder": "#5A337D"
+      }
+    },
+    {
+      "name": "CrazyRichardSoldIt",
+      "brandOverrideHex": "#dcec65",
+      "logoUrl": "logos/CrazyRichardSoldIt",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#050505",
+        "btnBg": "#FFFFFF",
+        "bannerBorder": "#050505"
+      }
+    },
+    {
+      "name": "Davis&BellAuctionServicesLLC",
+      "brandOverrideHex": "#5489f2",
+      "logoUrl": "logos/Davis&BellAuctionServicesLLC",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": false,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#ffffff",
+        "btnBg": "#000000",
+        "bannerBorder": "#000000"
+      }
+    },
+    {
+      "name": "DavisFamilyAuctionsLLC",
+      "brandOverrideHex": "#000000",
+      "logoUrl": "logos/DavisFamilyAuctionsLLC",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#7D544E",
+        "btnBg": "#7D564B",
+        "bannerBorder": "#D1C7B4"
+      }
+    },
+    {
+      "name": "DeMossAuctionCo",
+      "brandOverrideHex": "#b8b8b8",
+      "logoUrl": "logos/DeMossAuctionCo",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": false,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#ffffff",
+        "btnBg": "#f00000",
+        "bannerBorder": "#ec0000"
+      }
+    },
+    {
+      "name": "DonGutheryAuctions",
+      "brandOverrideHex": "#A7A8A9",
+      "logoUrl": "logos/DonGutheryAuctions",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#080808",
+        "btnBg": "#ED0200",
+        "bannerBorder": "#F30000"
+      }
+    },
+    {
+      "name": "DownsAuction",
+      "brandOverrideHex": "#000000",
+      "logoUrl": "logos/DownsAuction",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#1f5dad",
+        "btnBg": "#1f5dad",
+        "bannerBorder": "#1f5dad"
+      }
+    },
+    {
+      "name": "DudleysAuction",
+      "logoUrl": "logos/DudleysAuction",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#124d00",
+        "btnBg": "#124d00",
+        "bannerBorder": "#124d00"
+      }
+    },
+    {
+      "name": "DursrudyAuctions",
+      "brandOverrideHex": "#d9d9d9",
+      "logoUrl": "logos/DursrudyAuctions",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#29063c",
+        "btnBg": "#29063c",
+        "bannerBorder": "#29063c",
+        "auctionText": "#29063c",
+        "dateText": "#29063c"
+      }
+    },
+    {
+      "name": "DustFactoryAuctionsLLC",
+      "brandOverrideHex": "#B8B8B8",
+      "logoUrl": "logos/DustFactoryAuctionsLLC",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#050505",
+        "btnBg": "#0D0D0D",
+        "bannerBorder": "#050505"
+      }
+    },
+    {
+      "name": "EarlywineAuctions",
+      "brandOverrideHex": "#F5F5F5",
+      "logoUrl": "logos/EarlywineAuctions",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#3540BF",
+        "btnBg": "#3F42C5",
+        "bannerBorder": "#3A41C2"
+      }
+    },
+    {
+      "name": "EquipmentMarketers&Appraisers",
+      "brandOverrideHex": "#bfbfbf",
+      "logoUrl": "logos/EquipmentMarketers&Appraisers",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#503424",
+        "btnBg": "#4f3424",
+        "bannerBorder": "#4f3424"
+      }
+    },
+    {
+      "name": "Estate Transitions",
+      "brandOverrideHex": "#06090f",
+      "logoUrl": "logos/Estate Transitions",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#3c82f4",
+        "btnBg": "#3e80f3",
+        "bannerBorder": "#3e80f3",
+        "auctionText": "#ffffff",
+        "dateText": "#ffffff"
+      }
+    },
+    {
+      "name": "ETXLiquidation",
+      "brandOverrideHex": "#bfbfbf",
+      "logoUrl": "logos/ETXLiquidation",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#3a69a1",
+        "btnBg": "#3a69a1",
+        "bannerBorder": "#3a69a1"
+      }
+    },
+    {
+      "name": "ExitRealtyBobLamb&Associates",
+      "brandOverrideHex": "#ffffff",
+      "logoUrl": "logos/ExitRealtyBobLamb&Associates",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#2d8c9b",
+        "btnBg": "#2d8c9b",
+        "bannerBorder": "#2d8c9b"
+      }
+    },
+    {
+      "name": "FinestKnown",
+      "brandOverrideHex": "#ffffff",
+      "logoUrl": "logos/finestknown",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#ffffff",
+        "btnBg": "#030303",
+        "bannerBorder": "#000000"
+      }
+    },
+    {
+      "name": "FirstPickCollectibles",
+      "brandOverrideHex": "#000000",
+      "logoUrl": "logos/firstpickcollectibles",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#b1842c",
+        "btnBg": "#b28927",
+        "bannerBorder": "#b68a31"
+      }
+    },
+    {
+      "name": "GoldStandardAuctions",
+      "brandOverrideHex": "#134106",
+      "logoUrl": "logos/GoldStandardAuctions",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#e7d264",
+        "btnBg": "#e1d251",
+        "bannerBorder": "#e4d25b",
+        "auctionText": "#e1d251",
+        "dateText": "#dfd245"
+      }
+    },
+    {
+      "name": "GrandArmyAuctions",
+      "brandOverrideHex": "#ADADAD",
+      "logoUrl": "logos/GrandArmyAuctions",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#000000",
+        "btnBg": "#100F0F",
+        "bannerBorder": "#000000"
+      }
+    },
+    {
+      "name": "GrasonsEstateSalesofSouthernAZ",
+      "brandOverrideHex": "#bfbfbf",
+      "logoUrl": "logos/GrasonsEstateSalesofSouthernAZ",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#ffffff",
+        "btnBg": "#dd1340",
+        "bannerBorder": "#d6173f"
+      }
+    },
+    {
+      "name": "H3Auctions",
+      "logoUrl": "logos/H3Auctions",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#000000",
+        "btnBg": "#e65500",
+        "bannerBorder": "#000000"
+      }
+    },
+    {
+      "name": "HistoricHouston",
+      "brandOverrideHex": "#B8B7B7",
+      "logoUrl": "logos/HistoricHouston",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#000000",
+        "btnBg": "#90B332",
+        "bannerBorder": "#90B332"
+      }
+    },
+    {
+      "name": "HonestShopInc",
+      "brandOverrideHex": "#f3f1f1",
+      "logoUrl": "logos/HonestShopInc",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#ffffff",
+        "btnBg": "#8427e2",
+        "bannerBorder": "#8724de"
+      }
+    },
+    {
+      "name": "HonestyComics&CollectiblesLLC",
+      "brandOverrideHex": "#c73b26",
+      "logoUrl": "logos/HonestyComics&CollectiblesLLC",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#0a0e1f",
+        "btnBg": "#b32c19",
+        "bannerBorder": "#0a0e1f"
+      }
+    },
+    {
+      "name": "IntegrityAuctionHouse",
+      "brandOverrideHex": "#02266E",
+      "logoUrl": "logos/IntegrityAuctionHouse",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#9D8220",
+        "btnBg": "#000000",
+        "bannerBorder": "#9D8220"
+      }
+    },
+    {
+      "name": "InternationalArtAuctionGallery",
+      "brandOverrideHex": "#ffffff",
+      "logoUrl": "logos/InternationalArtAuctionGallery",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#000000",
+        "btnBg": "#080808",
+        "bannerBorder": "#000000"
+      }
+    },
+    {
+      "name": "InternationalArtAuctionGalleryNEW",
+      "brandOverrideHex": "#ffffff",
+      "logoUrl": "logos/InternationalArtAuctionGalleryNEW",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#c95e1f",
+        "btnBg": "#c95e1f",
+        "bannerBorder": "#c95e1f"
+      }
+    },
+    {
+      "name": "JasonSimpsonAuctionGroup",
+      "brandOverrideHex": "#D4D4D4",
+      "logoUrl": "logos/JasonSimpsonAuctionGroup",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#A66C5B",
+        "btnBg": "#A66C5B",
+        "bannerBorder": "#A66C5B"
+      }
+    },
+    {
+      "name": "JFMarketing",
+      "brandOverrideHex": "#cccccc",
+      "logoUrl": "logos/JFMarketing",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#B30000",
+        "btnBg": "#B30000",
+        "bannerBorder": "#B30000"
+      }
+    },
+    {
+      "name": "Johnny'sAuctionLakeHavasu",
+      "brandOverrideHex": "#000000",
+      "logoUrl": "logos/Johnny'sAuctionLakeHavasu",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#f48900",
+        "btnBg": "#fceb00",
+        "bannerBorder": "#f48900"
+      }
+    },
+    {
+      "name": "JohnSiskAuctioneers,Inc.",
+      "brandOverrideHex": "#b5b5b5",
+      "logoUrl": "logos/JohnSiskAuctioneers,Inc.",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#df7700",
+        "btnBg": "#df7700",
+        "bannerBorder": "#e77800",
+        "auctionText": "#ffffff",
+        "dateText": "#ffffff"
+      }
+    },
+    {
+      "name": "JRSAuctions",
+      "brandOverrideHex": "#ffffff",
+      "logoUrl": "logos/JRSAuctions",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": false,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#ffffff",
+        "btnBg": "#da1300",
+        "bannerBorder": "#000000"
+      }
+    },
+    {
+      "name": "justdiscoveredAuctions",
+      "logoUrl": "logos/justdiscoveredAuctions",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#ffffff",
+        "btnBg": "#1e8a8e",
+        "bannerBorder": "#1e8a8e",
+        "auctionText": "#ffffff",
+        "dateText": "#ffffff"
+      },
+      "brandOverrideHex": "#c2c2c2"
+    },
+    {
+      "name": "Ken Carpenter Auction & Realty LLC",
+      "brandOverrideHex": "#b3b3b3",
+      "logoUrl": "logos/Ken Carpenter Auction & Realty LLC",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#262526",
+        "btnBg": "#262526",
+        "bannerBorder": "#262526",
+        "auctionText": "#262526",
+        "dateText": "#262526"
+      }
+    },
+    {
+      "name": "KrueckebergAuction&Realty",
+      "brandOverrideHex": "#c7c9cc",
+      "logoUrl": "logos/KrueckebergAuction&Realty",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#e3151a",
+        "btnBg": "#e3151a",
+        "bannerBorder": "#e3151a"
+      }
+    },
+    {
+      "name": "Laura'sImport&AntiqueAuctions",
+      "brandOverrideHex": "#C0C1C4",
+      "logoUrl": "logos/Laura'sImport&AntiqueAuctions",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#A49356",
+        "btnBg": "#A0934E",
+        "bannerBorder": "#A29352"
+      }
+    },
+    {
+      "name": "LockStock&BarrelAuctions",
+      "brandOverrideHex": "#000000",
+      "logoUrl": "logos/LockStock&BarrelAuctions",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#b61c2a",
+        "btnBg": "#b61c2a",
+        "bannerBorder": "#ae1926",
+        "auctionText": "#ffffff",
+        "dateText": "#ffffff"
+      }
+    },
+    {
+      "name": "MajesticCollectibles",
+      "brandOverrideHex": "#ffffef",
+      "logoUrl": "logos/MajesticCollectibles",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#1d1997",
+        "btnBg": "#f7c800",
+        "bannerBorder": "#221b9a",
+        "auctionText": "#1d1998",
+        "dateText": "#1d1998"
+      }
+    },
+    {
+      "name": "Martin&RuttAuctioneers",
+      "logoUrl": "logos/Martin&RuttAuctioneers",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#952a2d",
+        "btnBg": "#892829",
+        "bannerBorder": "#8f292b",
+        "auctionText": "#ffffff",
+        "dateText": "#ffffff"
+      },
+      "brandOverrideHex": "#cdd1b7"
+    },
+    {
+      "name": "MartinoRealty&Auctioneers",
+      "brandOverrideHex": "#ABABAB",
+      "logoUrl": "logos/MartinoRealty&Auctioneers",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#1C2B39",
+        "btnBg": "#1C2B39",
+        "bannerBorder": "#1C2B39"
+      }
+    },
+    {
+      "name": "MelDavisAuctions",
+      "brandOverrideHex": "#f2f2f2",
+      "logoUrl": "logos/MelDavisAuctions",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#c52421",
+        "btnBg": "#b51e11",
+        "bannerBorder": "#bd211a"
+      }
+    },
+    {
+      "name": "MeridianEquipment",
+      "logoUrl": "logos/MeridianEquipment",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#000000",
+        "btnBg": "#000000",
+        "bannerBorder": "#000000"
+      }
+    },
+    {
+      "name": "MiamiAuctionsandAppraisalLLC",
+      "logoUrl": "logos/MiamiAuctionsandAppraisalLLC",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#d3352e",
+        "btnBg": "#cb332b",
+        "bannerBorder": "#100f0f",
+        "auctionText": "#ffffff",
+        "dateText": "#ffffff"
+      }
+    },
+    {
+      "name": "MikeHavenarAuctioneers",
+      "brandOverrideHex": "#870000",
+      "logoUrl": "logos/MikeHavenarAuctioneers",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#000000",
+        "btnBg": "#810000",
+        "bannerBorder": "#000000"
+      }
+    },
+    {
+      "name": "MostAnythingAuctions",
+      "brandOverrideHex": "#000000",
+      "logoUrl": "logos/MostAnythingAuctions",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#36a395",
+        "btnBg": "#36a395",
+        "bannerBorder": "#36a395"
+      }
+    },
+    {
+      "name": "MotherlodeLiquidation",
+      "brandOverrideHex": "#000000",
+      "logoUrl": "logos/MotherlodeLiquidation",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#CFA656",
+        "btnBg": "#C7A649",
+        "bannerBorder": "#CBA650"
+      }
+    },
+    {
+      "name": "Page'sThievesMarket,Inc",
+      "logoUrl": "logos/Page'sThievesMarket,Inc",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#3d3732",
+        "btnBg": "#3d3732",
+        "bannerBorder": "#3d3732",
+        "auctionText": "#3d3732",
+        "dateText": "#3d3732"
+      }
+    },
+    {
+      "name": "PageAuctionCo",
+      "brandOverrideHex": "#bbb9b9",
+      "logoUrl": "logos/PageAuctionCo",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#84121a",
+        "btnBg": "#84121a",
+        "bannerBorder": "#84121a"
+      }
+    },
+    {
+      "name": "Paul'sAuctionHouse",
+      "brandOverrideHex": "#000000",
+      "logoUrl": "logos/Paul'sAuctionHouse",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#bcaa6c",
+        "btnBg": "#baaa68",
+        "bannerBorder": "#baaa68",
+        "auctionText": "#ffffff",
+        "dateText": "#ffffff"
+      }
+    },
+    {
+      "name": "PCHSignatureAuctions",
+      "logoUrl": "logos/PCHSignatureAuctions",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#000000",
+        "btnBg": "#100f0f",
+        "bannerBorder": "#000000",
+        "auctionText": "#000000",
+        "dateText": "#000000"
+      },
+      "brandOverrideHex": "#f0efe7"
+    },
+    {
+      "name": "PowellAuction&RealtyLLC",
+      "brandOverrideHex": "#345cfe",
+      "logoUrl": "logos/PowellAuction&RealtyLLC",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#ffffff",
+        "btnBg": "#ffffff",
+        "bannerBorder": "#ffffff"
+      }
+    },
+    {
+      "name": "Property1VegasLLC",
+      "brandOverrideHex": "#000000",
+      "logoUrl": "logos/Property1VegasLLC",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#c9b371",
+        "btnBg": "#c9b371",
+        "bannerBorder": "#c9b371"
+      }
+    },
+    {
+      "name": "PutmanAuctioneersInc.",
+      "brandOverrideHex": "#ffffff",
+      "logoUrl": "logos/PutmanAuctioneersInc.",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#e22c46",
+        "btnBg": "#e22c46",
+        "bannerBorder": "#e22c46"
+      }
+    },
+    {
+      "name": "RedlineAuctionService",
+      "brandOverrideHex": "#000000",
+      "logoUrl": "logos/RedlineAuctionService",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#ff5528",
+        "btnBg": "#ff5528",
+        "bannerBorder": "#ff5528"
+      }
+    },
+    {
+      "name": "RhythmAuctions",
+      "brandOverrideHex": "#7daeed",
+      "logoUrl": "logos/RhythmAuctions",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#b2001c",
+        "btnBg": "#b2001c",
+        "bannerBorder": "#b2001c"
+      }
+    },
+    {
+      "name": "RonBrewerAuctions",
+      "logoUrl": "logos/RonBrewerAuctions",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": false,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#ffffff",
+        "btnBg": "#e5322e",
+        "bannerBorder": "#000000"
+      }
+    },
+    {
+      "name": "Rowley'sAuctionService",
+      "logoUrl": "logos/Rowley'sAuctionService",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#000000",
+        "btnBg": "#971a26",
+        "bannerBorder": "#000000"
+      }
+    },
+    {
+      "name": "Seuyco",
+      "brandOverrideHex": "#7daeed",
+      "logoUrl": "logos/Seuyco",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#000000",
+        "btnBg": "#100e0e",
+        "bannerBorder": "#000000"
+      }
+    },
+    {
+      "name": "ShoresAuctionService",
+      "brandOverrideHex": "#c2c2c2",
+      "logoUrl": "logos/ShoresAuctionService",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#4130e9",
+        "btnBg": "#4130e9",
+        "bannerBorder": "#4130e9"
+      }
+    },
+    {
+      "name": "SnakeRiverAuctions",
+      "brandOverrideHex": "#d04f14",
+      "logoUrl": "logos/SnakeRiverAuctions",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#0a2d3a",
+        "btnBg": "#d15016",
+        "bannerBorder": "#0e3549"
+      }
+    },
+    {
+      "name": "SoutheasternCreditUnionSolutionsLLC",
+      "logoUrl": "logos/SoutheasternCreditUnionSolutionsLLC",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#01444c",
+        "btnBg": "#01444c",
+        "bannerBorder": "#01444c",
+        "auctionText": "#01444c",
+        "dateText": "#01444c"
+      },
+      "brandOverrideHex": "#bababa"
+    },
+    {
+      "name": "SpringhillAuctioneers",
+      "brandOverrideHex": "#ededed",
+      "logoUrl": "logos/SpringhillAuctioneers",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#c30b16",
+        "btnBg": "#ca0713",
+        "bannerBorder": "#c30b16"
+      }
+    },
+    {
+      "name": "StevensAuctionServiceLLC",
+      "brandOverrideHex": "#0002fe",
+      "logoUrl": "logos/StevensAuctionServiceLLC",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#ffffff",
+        "btnBg": "#000000",
+        "bannerBorder": "#1b1818"
+      }
+    },
+    {
+      "name": "Stumpff'sRealty&AuctionServiceInc.",
+      "brandOverrideHex": "#c7c7c7",
+      "logoUrl": "logos/Stumpff'sRealty&AuctionServiceInc.",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#000000",
+        "btnBg": "#efc400",
+        "bannerBorder": "#f4c500"
+      }
+    },
+    {
+      "name": "Sturgeon'sTractor&TruckSales",
+      "brandOverrideHex": "#ababab",
+      "logoUrl": "logos/Sturgeon'sTractor&TruckSales",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#000000",
+        "btnBg": "#a61d17",
+        "bannerBorder": "#ad201d"
+      }
+    },
+    {
+      "name": "SundownAuctionServices",
+      "brandOverrideHex": "#4D4C4C",
+      "logoUrl": "logos/SundownAuctionServices",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#49A8FF",
+        "btnBg": "#F8CC00",
+        "bannerBorder": "#F8CB00"
+      }
+    },
+    {
+      "name": "TexAuctionsBuda",
+      "brandOverrideHex": "#9faafe",
+      "logoUrl": "logos/TexAuctionsBuda",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#ffffff",
+        "btnBg": "#00a7f5",
+        "bannerBorder": "#00a7f5"
+      }
+    },
+    {
+      "name": "TheArchiveAuction",
+      "brandOverrideHex": "#000000",
+      "logoUrl": "logos/TheArchiveAuction",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#AE70AA",
+        "btnBg": "#A670AC",
+        "bannerBorder": "#AA70AB",
+        "auctionText": "#FFFFFF",
+        "dateText": "#FFFFFF"
+      }
+    },
+    {
+      "name": "TheCarlinCompanyRealty&Auctioneers",
+      "brandOverrideHex": "#bfbfbf",
+      "logoUrl": "logos/TheCarlinCompanyRealty&Auctioneers",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#000000",
+        "btnBg": "#eaba1c",
+        "bannerBorder": "#eaba1c"
+      }
+    },
+    {
+      "name": "TheHobbyVault",
+      "brandOverrideHex": "#c7c6c6",
+      "logoUrl": "logos/TheHobbyVault",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#5c2fe1",
+        "btnBg": "#5e35e9",
+        "bannerBorder": "#5d32e5"
+      }
+    },
+    {
+      "name": "TNTAuctionsInc",
+      "brandOverrideHex": "#ebc800",
+      "logoUrl": "logos/TNTAuctionsInc",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#c00000",
+        "btnBg": "#b00000",
+        "bannerBorder": "#b80000"
+      }
+    },
+    {
+      "name": "Trash2Tresures",
+      "logoUrl": "logos/Trash2Tresures",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#0f787a",
+        "btnBg": "#10777d",
+        "bannerBorder": "#0f787a",
+        "auctionText": "#ffffff",
+        "dateText": "#ffffff"
+      },
+      "brandOverrideHex": "#c9c9c9"
+    },
+    {
+      "name": "TumbleweedEquipment&AuctionCoofWestTexas",
+      "brandOverrideHex": "#FFFFFF",
+      "logoUrl": "logos/TumbleweedEquipment&AuctionCoofWestTexas",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#B12E38",
+        "btnBg": "#B32E34",
+        "bannerBorder": "#B32E34"
+      }
+    },
+    {
+      "name": "UnitedCountryBlueRidgeLand&AuctionCoInc",
+      "brandOverrideHex": "#b7a9a9",
+      "logoUrl": "logos/UnitedCountryBlueRidgeLand&AuctionCoInc",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#1f447d",
+        "btnBg": "#03714c",
+        "bannerBorder": "#1f447d"
+      }
+    },
+    {
+      "name": "UnitedCountryGarrettRealtyandAuction",
+      "brandOverrideHex": "#b3b2b2",
+      "logoUrl": "logos/UnitedCountryGarrettRealtyandAuction",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#1c2a3a",
+        "btnBg": "#1c2a3a",
+        "bannerBorder": "#1c2a3a",
+        "auctionText": "#1c2a3a",
+        "dateText": "#1c2a3a"
+      }
+    },
+    {
+      "name": "WarrenInc.",
+      "brandOverrideHex": "#bababa",
+      "logoUrl": "logos/WarrenInc.",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#6a4308",
+        "btnBg": "#6a4307",
+        "bannerBorder": "#6a4307"
+      }
+    },
+    {
+      "name": "WashingtonSurplusInc",
+      "brandOverrideHex": "#b8b9bc",
+      "logoUrl": "logos/WashingtonSurplusInc",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#1b337d",
+        "btnBg": "#1b337d",
+        "bannerBorder": "#1b337d"
+      }
+    },
+    {
+      "name": "WilkinsonAuction&Realty",
+      "brandOverrideHex": "#C2C2C2",
+      "logoUrl": "logos/WilkinsonAuction&Realty",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#C91F24",
+        "btnBg": "#B81717",
+        "bannerBorder": "#C01B1E"
+      }
+    }
+  ]
+}{
+  "presets": [
+    {
+      "name": "AccurateGunAuctions",
+      "logoUrl": "logos/AccurateGunAuctions",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#ffffff",
+        "btnBg": "#000000",
+        "bannerBorder": "#000000"
+      }
+    },
+    {
+      "name": "AdcockAuctions",
+      "brandOverrideHex": "#ffffff",
+      "logoUrl": "logos/AdcockAuctions",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#010101",
+        "btnBg": "#0f0f0f",
+        "bannerBorder": "#010101",
+        "auctionText": "#ffffff",
+        "dateText": "#ffffff"
+      }
+    },
+    {
+      "name": "AffordableCreations",
+      "brandOverrideHex": "#BFBFC0",
+      "logoUrl": "logos/AffordableCreations",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#56307B",
+        "btnBg": "#F48188",
+        "bannerBorder": "#56307B"
+      }
+    },
+    {
+      "name": "AhrensAuction",
+      "brandOverrideHex": "#C7C7C7",
+      "logoUrl": "logos/AhrensAuction",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#D81213",
+        "btnBg": "#D81213",
+        "bannerBorder": "#E2191E"
+      }
+    },
+    {
+      "name": "AllStarAuctionsInc.",
+      "brandOverrideHex": "#ffffff",
+      "logoUrl": "logos/AllStarAuctionsInc.",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#b82127",
+        "btnBg": "#b82127",
+        "bannerBorder": "#b82127"
+      }
+    },
+    {
+      "name": "AllStarSportsMemorabilia",
+      "brandOverrideHex": "#1C1C1C",
+      "logoUrl": "logos/AllStarSportsMemorabilia",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#000000",
+        "btnBg": "#000000",
+        "bannerBorder": "#000000"
+      }
+    },
+    {
+      "name": "AmericanRealty&AuctionLLC",
+      "logoUrl": "logos/AmericanRealty&AuctionLLC",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#d90b36",
+        "btnBg": "#d90b36",
+        "bannerBorder": "#d90b36",
+        "auctionText": "#ffffff",
+        "dateText": "#ffffff"
+      }
+    },
+    {
+      "name": "ANCollectibles",
+      "brandOverrideHex": "#000000",
+      "logoUrl": "logos/ANCollectibles",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#477885",
+        "btnBg": "#537887",
+        "bannerBorder": "#4E7886"
+      }
+    },
+    {
+      "name": "BenzEnterprisesAuctions",
+      "brandOverrideHex": "#c2c2c2",
+      "logoUrl": "logos/BenzEnterprisesAuctions",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#a70e26",
+        "btnBg": "#990420",
+        "bannerBorder": "#a00923"
+      }
+    },
+    {
+      "name": "BestBuyAuctioneers",
+      "brandOverrideHex": "#1b49b6",
+      "logoUrl": "logos/BestBuyAuctioneers",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#eb0002",
+        "btnBg": "#d70000",
+        "bannerBorder": "#e10000"
+      }
+    },
+    {
+      "name": "BIDBIGNOW",
+      "brandOverrideHex": "#000000",
+      "logoUrl": "logos/BIDBIGNOW",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#FFFFFF",
+        "btnBg": "#C48A17",
+        "bannerBorder": "#C48A17"
+      }
+    },
+    {
+      "name": "BidHub",
+      "brandOverrideHex": "#000000",
+      "logoUrl": "logos/BidHub",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#e10f1c",
+        "btnBg": "#ce0000",
+        "bannerBorder": "#d70410",
+        "auctionText": "#ffffff",
+        "dateText": "#ffffff"
+      }
+    },
+    {
+      "name": "BillRamsey&Associates",
+      "brandOverrideHex": "#cccccc",
+      "logoUrl": "logos/BillRamsey&Associates,LLC",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#d01c27",
+        "btnBg": "#d11b26",
+        "bannerBorder": "#d11b27"
+      }
+    },
+    {
+      "name": "BPAUCTIONS",
+      "logoUrl": "logos/BPAUCTIONS",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#ffffff",
+        "btnBg": "#000000",
+        "bannerBorder": "#000000"
+      }
+    },
+    {
+      "name": "BradshawAuctions",
+      "brandOverrideHex": "#0057FF",
+      "logoUrl": "logos/BradshawAuctions",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#EE1615",
+        "btnBg": "#F51614",
+        "bannerBorder": "#EE1615"
+      }
+    },
+    {
+      "name": "BrettaBrothersInc",
+      "brandOverrideHex": "#A1A1A1",
+      "logoUrl": "logos/BrettaBrothersInc",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#53161E",
+        "btnBg": "#53161E",
+        "bannerBorder": "#54161E"
+      }
+    },
+    {
+      "name": "BrightStarAntiquesCo.",
+      "brandOverrideHex": "#d4c4c4",
+      "logoUrl": "logos/BrightStarAntiquesCo.",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": false,
+        "dateText": false
+      },
+      "pickerColors": {
+        "photoBorder": "#b03d11",
+        "btnBg": "#af3f11",
+        "bannerBorder": "#ad3b11"
+      }
+    },
+    {
       "name": "Bryan'sAuctionServices",
       "brandOverrideHex": "#c2c2c2",
       "logoUrl": "logos/Bryan'sAuctionServices",
