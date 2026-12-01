@@ -1135,6 +1135,27 @@
       "brandOverrideHex": "#c2c2c2"
     },
     {
+      "name": "Ken Carpenter Auction & Realty LLC",
+      "brandOverrideHex": "#b3b3b3",
+      "logoUrl": "logos/Ken Carpenter Auction & Realty LLC",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#262526",
+        "btnBg": "#262526",
+        "bannerBorder": "#262526",
+        "auctionText": "#262526",
+        "dateText": "#262526"
+      }
+    },
+    {
       "name": "KrueckebergAuction&Realty",
       "brandOverrideHex": "#c7c9cc",
       "logoUrl": "logos/KrueckebergAuction&Realty",
