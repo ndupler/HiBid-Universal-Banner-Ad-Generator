@@ -1116,6 +1116,27 @@
       }
     },
     {
+      "name": "JPacAuctionCo.",
+      "brandOverrideHex": "#c2c4c7",
+      "logoUrl": "logos/JPacAuctionCo.",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": true,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#223d6f",
+        "btnBg": "#223d6f",
+        "bannerBorder": "#223d6f",
+        "auctionText": "#223d6f",
+        "dateText": "#223d6f"
+      }
+    },
+    {
       "name": "JRSAuctions",
       "brandOverrideHex": "#ffffff",
       "logoUrl": "logos/JRSAuctions",
