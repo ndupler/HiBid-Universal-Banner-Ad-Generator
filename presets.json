@@ -924,6 +924,27 @@
       }
     },
     {
+      "name": "HarrisonAuction&Realtor",
+      "brandOverrideHex": "#c8c9cb",
+      "logoUrl": "logos/HarrisonAuction&Realtor",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#010101",
+        "btnBg": "#050505",
+        "bannerBorder": "#010101",
+        "auctionText": "#000000",
+        "dateText": "#000000"
+      }
+    },
+    {
       "name": "HistoricHouston",
       "brandOverrideHex": "#B8B7B7",
       "logoUrl": "logos/HistoricHouston",
