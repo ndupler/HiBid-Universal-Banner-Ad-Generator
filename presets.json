@@ -1078,6 +1078,27 @@
       }
     },
     {
+      "name": "JewelryAuctionsInc.",
+      "brandOverrideHex": "#bfbfbf",
+      "logoUrl": "logos/JewelryAuctionsInc.",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#334258",
+        "btnBg": "#334258",
+        "bannerBorder": "#334258",
+        "auctionText": "#334258",
+        "dateText": "#334258"
+      }
+    },
+    {
       "name": "JFMarketing",
       "brandOverrideHex": "#cccccc",
       "logoUrl": "logos/JFMarketing",
