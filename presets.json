@@ -868,6 +868,27 @@
       }
     },
     {
+      "name": "Gordyville USAAuctions",
+      "brandOverrideHex": "#c4c4c4",
+      "logoUrl": "logos/Gordyville USAAuctions",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#08163b",
+        "btnBg": "#e01d26",
+        "bannerBorder": "#08163b",
+        "auctionText": "#08163b",
+        "dateText": "#08163b"
+      }
+    },
+    {
       "name": "GrandArmyAuctions",
       "brandOverrideHex": "#ADADAD",
       "logoUrl": "logos/GrandArmyAuctions",
