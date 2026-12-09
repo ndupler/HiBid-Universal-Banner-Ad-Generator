@@ -1880,6 +1880,27 @@
       }
     },
     {
+      "name": "TaylorAuction",
+      "brandOverrideHex": "#cccccc",
+      "logoUrl": "logos/TaylorAuction",
+      "colorState": {
+        "gradDir": false,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": false,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#000000",
+        "btnBg": "#e23e46",
+        "bannerBorder": "#ee2129",
+        "auctionText": "#000000",
+        "dateText": "#000000"
+      }
+    },
+    {
       "name": "TexAuctionsBuda",
       "brandOverrideHex": "#9faafe",
       "logoUrl": "logos/TexAuctionsBuda",
