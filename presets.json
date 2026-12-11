@@ -1707,6 +1707,27 @@
       }
     },
     {
+      "name": "SeizedSales",
+      "brandOverrideHex": "#faf7ef",
+      "logoUrl": "logos/SeizedSales",
+      "colorState": {
+        "gradDir": true,
+        "photoBorder": true,
+        "bannerBorder": true,
+        "btnBorder": false,
+        "btnText": true,
+        "auctionText": true,
+        "dateText": true
+      },
+      "pickerColors": {
+        "photoBorder": "#34220d",
+        "btnBg": "#34220d",
+        "bannerBorder": "#34220d",
+        "auctionText": "#34220d",
+        "dateText": "#34220d"
+      }
+    },
+    {
       "name": "Seuyco",
       "brandOverrideHex": "#7daeed",
       "logoUrl": "logos/Seuyco",
